@@ -1,0 +1,127 @@
+commit a0fe4ebdfa4250abb57fd5aed1866ed92aa0a916
+Author: Adria <48220936x@iespoblenou.org>
+Date:   Wed Nov 26 09:45:20 2025 +0100
+
+    Update Introduction of README.md
+
+ MarkdownProject/Notes/README.md | 1 +
+ 1 file changed, 1 insertion(+)
+
+commit a6af82552d29dd4bbecc4f0d9cdf00d62b49b947
+Author: Adria <48220936x@iespoblenou.org>
+Date:   Wed Nov 26 09:36:34 2025 +0100
+
+    Merge add-license branch into main
+
+ MarkdownProject/Notes/LICENSE.md | 0
+ 1 file changed, 0 insertions(+), 0 deletions(-)
+
+commit 1951e8d2bd294b4ad4bb96922e8a9f9f507ea19a
+Author: Adria <48220936x@iespoblenou.org>
+Date:   Wed Nov 26 09:00:16 2025 +0100
+
+    Add project logo to README
+
+ MarkdownProject/Images/logo.jpg        | Bin 0 -> 38378 bytes
+ MarkdownProject/Notes/images/logo.png  | Bin 0 -> 2832 bytes
+ MarkdownProject/Notes/images/logo1.jpg | Bin 0 -> 38378 bytes
+ hello-world                            |   1 +
+ tutorial/.gitignore                    |   2 ++
+ 5 files changed, 3 insertions(+)
+
+commit a2e2eb62e728b028ff1a3b92ae5e3dd35c6bfd7a
+Author: Adria <48220936x@iespoblenou.org>
+Date:   Wed Nov 26 08:38:35 2025 +0100
+
+    Add sections to README
+
+ MarkdownProject/Notes/README.md | 10 ++++++++++
+ 1 file changed, 10 insertions(+)
+
+commit 4a5f59fe23e48ea5a9c7e0497af47f20590395f2
+Author: Adria <48220936x@iespoblenou.org>
+Date:   Wed Nov 19 09:31:53 2025 +0100
+
+    Add README with project introduction
+
+ MarkdownProject/Notes/README.md | 0
+ 1 file changed, 0 insertions(+), 0 deletions(-)
+
+commit 6bbc95967bd191eb1cef4c4e94e29090b1a5176e
+Author: Adria <48220936x@iespoblenou.org>
+Date:   Wed Nov 19 09:14:24 2025 +0100
+
+    initial commit with .gitignore
+
+ MarkdownProject/Notes/.gitignore | 0
+ MarkdownProject/Notes/notes.txt  | 0
+ 2 files changed, 0 insertions(+), 0 deletions(-)
+
+commit 4344a9b877fc8b91fd1e7b0af9a5461b78d9db9e
+Author: Adria <48220936x@iespoblenou.org>
+Date:   Wed Nov 5 08:40:27 2025 +0100
+
+    index 2 fotos
+
+ tutorial/index.html       |   2 +-
+ tutorial/kuala_lumpur.jpg | Bin 0 -> 60175 bytes
+ 2 files changed, 1 insertion(+), 1 deletion(-)
+
+commit e2c938012f48f1cc5ff6e1b6b7012a5a1ec54346
+Author: Adria <48220936x@iespoblenou.org>
+Date:   Wed Oct 29 09:50:15 2025 +0100
+
+    merged with hello-world-images after fixing conflicts
+
+ tutorial/index.html | 27 ++++++++++++++++++++-------
+ 1 file changed, 20 insertions(+), 7 deletions(-)
+
+commit 4e9af2637d1c941cedad1ed40ab9c379312e0437
+Author: Adria <48220936x@iespoblenou.org>
+Date:   Wed Oct 29 09:00:33 2025 +0100
+
+    Added image to Hello World
+
+ tutorial/img_hello_world.jpg | Bin 0 -> 175483 bytes
+ tutorial/index.html          |  14 +++++++++++---
+ 2 files changed, 11 insertions(+), 3 deletions(-)
+
+commit c15777ce5064c126de9eba3fa1dc51bb777c7928
+Author: Adria <48220936x@iespoblenou.org>
+Date:   Wed Oct 29 08:42:18 2025 +0100
+
+    Updated index.html with a new line
+
+ tutorial/index.html | 12 ++++++++++++
+ 1 file changed, 12 insertions(+)
+
+commit bea9cdf137ac4ddb790a488bbebe746b2237b29a
+Author: Adria <48220936x@iespoblenou.org>
+Date:   Wed Oct 29 08:33:34 2025 +0100
+
+    First release of Hello World!
+
+ file.txt               | 1 +
+ file1.text             | 1 +
+ tutorial/ README.md    | 0
+ tutorial/bluestyle.css | 0
+ tutorial/index.html    | 0
+ 5 files changed, 2 insertions(+)
+
+commit 05c6f69c2391b2d607712a2ab70a2719bcf909f5
+Author: Adria <48220936x@iespoblenou.org>
+Date:   Wed Oct 22 09:41:20 2025 +0200
+
+    file2
+
+ file2.txt | 0
+ 1 file changed, 0 insertions(+), 0 deletions(-)
+
+commit 4489a131bb789bae4db0864840bfe67cddd2384f
+Author: Adria <48220936x@iespoblenou.org>
+Date:   Wed Oct 22 09:31:32 2025 +0200
+
+    init commit
+
+ file1.txt | 3 +++
+ 1 file changed, 3 insertions(+)
