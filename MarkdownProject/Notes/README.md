@@ -8,3 +8,4 @@ Introduction with link to [Git Documentation](https://git-scm.com/doc).
 - Usage
 - Contributing
 - License
+This project demonstrates Git and Markdown usage.
